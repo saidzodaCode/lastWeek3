@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.product-slider-custom {
+  padding: 0 60px;
+}
+
+.product-slider-custom .swiper-button-prev,
+.product-slider-custom .swiper-button-next {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #111;
+}
+
+.product-slider-custom .swiper-button-prev::after,
+.product-slider-custom .swiper-button-next::after {
+  font-size: 16px;
+  font-weight: 700;
+}
